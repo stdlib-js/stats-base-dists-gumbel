@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-07)
+## Unreleased (2026-12-18)
 
 <section class="commits">
 
@@ -12,6 +12,21 @@
 
 <details>
 
+-   [`d2596cc`](https://github.com/stdlib-js/stdlib/commit/d2596cc62a31d1b6ba4a84d9bda89d417c9197dd) - **bench:** refactor random number generation in `stats/base/dists/gumbel/logpdf` [(#17484)](https://github.com/stdlib-js/stdlib/pull/17484) _(by naman goyal)_
+-   [`0e47c97`](https://github.com/stdlib-js/stdlib/commit/0e47c973d9e3e2e4e35fea32638d177cfa8cd4c1) - **refactor:** use `constants/float64/nan` in `stats/base/dists/gumbel/logcdf` [(#16844)](https://github.com/stdlib-js/stdlib/pull/16844) _(by Uday Gund)_
+-   [`fed67ca`](https://github.com/stdlib-js/stdlib/commit/fed67ca5c061226163931386318cc61a44dbfc69) - **refactor:** use `constants/float64/nan` in `stats/base/dists/gumbel/cdf` [(#16811)](https://github.com/stdlib-js/stdlib/pull/16811) _(by Razeen Shaheed)_
+-   [`858b019`](https://github.com/stdlib-js/stdlib/commit/858b019c7df1c9f1d247116c3192a1235de65e80) - **refactor:** use `constants/float64/nan` in `stats/base/dists/gumbel/logpdf` [(#16812)](https://github.com/stdlib-js/stdlib/pull/16812) _(by Razeen Shaheed)_
+-   [`8fc070b`](https://github.com/stdlib-js/stdlib/commit/8fc070ba688cdb08c7175432a282a1a96e35b0e4) - **refactor:** use `constants/float64/nan` in `stats/base/dists/gumbel/pdf` [(#16813)](https://github.com/stdlib-js/stdlib/pull/16813) _(by Razeen Shaheed)_
+-   [`4909b8b`](https://github.com/stdlib-js/stdlib/commit/4909b8b29c1900038c9fc55b82a8975c799226a5) - **refactor:** use `constants/float64/nan` in `stats/base/dists/gumbel/quantile` [(#16814)](https://github.com/stdlib-js/stdlib/pull/16814) _(by Razeen Shaheed)_
+-   [`4c48983`](https://github.com/stdlib-js/stdlib/commit/4c48983e62421e73560fe83e1b8b3dd662d4e8c9) - **refactor:** use `constants/float64/nan` in `stats/base/dists/gumbel/kurtosis` [(#16707)](https://github.com/stdlib-js/stdlib/pull/16707) _(by Razeen Shaheed)_
+-   [`30a14d7`](https://github.com/stdlib-js/stdlib/commit/30a14d799ff341aedb97c984858b73570b0550c9) - **refactor:** use `constants/float64/nan` in `stats/base/dists/gumbel/skewness` [(#16708)](https://github.com/stdlib-js/stdlib/pull/16708) _(by Razeen Shaheed)_
+-   [`45a5bb9`](https://github.com/stdlib-js/stdlib/commit/45a5bb98b739540731d0b33123aa8bfc5e7dcd8f) - **refactor:** use `constants/float64/nan` in `stats/base/dists/gumbel/stdev` [(#16710)](https://github.com/stdlib-js/stdlib/pull/16710) _(by Razeen Shaheed)_
+-   [`de90953`](https://github.com/stdlib-js/stdlib/commit/de90953ea2b9296fd31f5d10a8605380746b091f) - **refactor:** use `constants/float64/nan` in `stats/base/dists/gumbel/variance` [(#16709)](https://github.com/stdlib-js/stdlib/pull/16709) _(by Razeen Shaheed)_
+-   [`9d20493`](https://github.com/stdlib-js/stdlib/commit/9d204931e0793fde06feb579d6efb0b9784744f4) - **refactor:** use `constants/float64/nan` in `stats/base/dists/gumbel/entropy` [(#16711)](https://github.com/stdlib-js/stdlib/pull/16711) _(by Razeen Shaheed)_
+-   [`6c9f3d7`](https://github.com/stdlib-js/stdlib/commit/6c9f3d7d4ce8ef245a6ea9f9eba7dbe0749aab1b) - **refactor:** use `constants/float64/nan` in `stats/base/dists/gumbel/mgf` [(#16712)](https://github.com/stdlib-js/stdlib/pull/16712) _(by Razeen Shaheed)_
+-   [`05c91fb`](https://github.com/stdlib-js/stdlib/commit/05c91fb92d5b7f36185a64096ad31b3fc12e95cc) - **refactor:** use `constants/float64/nan` in `stats/base/dists/gumbel/median` [(#16706)](https://github.com/stdlib-js/stdlib/pull/16706) _(by Razeen Shaheed)_
+-   [`fbca43f`](https://github.com/stdlib-js/stdlib/commit/fbca43ff41374bd7f993e36d54cf9ec496f1cdb5) - **refactor:** use `constants/float64/nan` in `stats/base/dists/gumbel/mode` [(#16705)](https://github.com/stdlib-js/stdlib/pull/16705) _(by Razeen Shaheed)_
+-   [`635af9a`](https://github.com/stdlib-js/stdlib/commit/635af9a74bb9aa9e7f8ed4b6036b79053d118c72) - **refactor:** use `constants/float64/nan` in `stats/base/dists/gumbel/mean` [(#16610)](https://github.com/stdlib-js/stdlib/pull/16610) _(by Razeen Shaheed)_
 -   [`8f624de`](https://github.com/stdlib-js/stdlib/commit/8f624de7eaf721da6bdb42adc299c4876a856c0f) - **style:** add missing whitespace [(#16522)](https://github.com/stdlib-js/stdlib/pull/16522) _(by Philipp Burckhardt)_
 -   [`7349dff`](https://github.com/stdlib-js/stdlib/commit/7349dffeddd90289879f06e70acc1be8544af75b) - **style:** add missing whitespace [(#16507)](https://github.com/stdlib-js/stdlib/pull/16507) _(by Philipp Burckhardt)_
 -   [`45b89dc`](https://github.com/stdlib-js/stdlib/commit/45b89dc4b9809816d96cf3176013776cc3575641) - **test:** migrate `stats/base/dists/gumbel/logcdf` to ULP-based assertions [(#15935)](https://github.com/stdlib-js/stdlib/pull/15935) _(by Athan Reines)_
@@ -66,14 +81,17 @@
 
 ### Contributors
 
-A total of 6 people contributed to this release. Thank you to the following contributors:
+A total of 9 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Bhargav Dabhade
 -   Karan Anand
 -   Lokesh Ranjan
 -   Philipp Burckhardt
+-   Razeen Shaheed
+-   Uday Gund
 -   anee3
+-   naman goyal
 
 </section>
 
